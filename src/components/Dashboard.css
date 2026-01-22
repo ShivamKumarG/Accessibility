@@ -1,0 +1,184 @@
+main {
+    padding: 1.5rem ;
+    max-width: 100%;
+    margin: auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #f9fafb;
+}
+
+
+h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #111827;
+}
+
+
+.dashboard-flex {
+    display: flex;
+    gap: 2rem;
+    align-items: stretch;
+}
+
+
+@media (max-width: 768px) {
+    .dashboard-flex {
+        flex-direction: column;
+    }
+}
+
+
+.dashboard-flex section {
+    flex: 1;
+    min-width: 0;
+    background: #ffffff;
+    padding: 4rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.dashboard-flex section:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    color: #1f2937;
+}
+
+
+section div[role="img"] {
+    width: 100%;
+    height: 100%;
+}
+
+
+.recharts-tooltip-wrapper {
+    font-size: 0.875rem;
+}
+
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+.sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  background: #0b5ed7;
+  color: #fff;
+  padding: 8px 12px;
+  z-index: 1000;
+  border-radius: 4px;
+}
+.skip-link:focus {
+  left: 8px;
+}
+
+
+.dashboard-flex {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 900px) {
+  .dashboard-flex {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.chart-section {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+
+.chart-controls {
+  border: none;
+  margin: 0 0 12px 0;
+  padding: 0;
+}
+.controls-legend {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.controls-hint {
+  margin: 0 0 8px 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 8px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+.radio-option .radio-label {
+  font-size: 0.95rem;
+}
+
+
+:focus-visible {
+  outline: 3px solid #0b5ed7;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.chart-wrapper {
+  width: 100%;
+  height: 300px;
+}
+
+
+.recharts-wrapper {
+  user-select: none;
+}
+
+
+.recharts-text {
+  fill: #1a1a1a !important;
+}
+
